@@ -53,6 +53,7 @@ This repository serves as my algorithmic laboratory and technical notebook. I am
 | [0017-letter-combinations-of-a-phone-number](https://github.com/samaunmahmud/LeetCode-365/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/samaunmahmud/LeetCode-365/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/samaunmahmud/LeetCode-365/tree/master/0038-count-and-say) |
+| [0068-text-justification](https://github.com/samaunmahmud/LeetCode-365/tree/master/0068-text-justification) |
 | [0125-valid-palindrome](https://github.com/samaunmahmud/LeetCode-365/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/samaunmahmud/LeetCode-365/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/samaunmahmud/LeetCode-365/tree/master/0242-valid-anagram) |
@@ -86,6 +87,7 @@ This repository serves as my algorithmic laboratory and technical notebook. I am
 | [0001-two-sum](https://github.com/samaunmahmud/LeetCode-365/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/samaunmahmud/LeetCode-365/tree/master/0011-container-with-most-water) |
 | [0053-maximum-subarray](https://github.com/samaunmahmud/LeetCode-365/tree/master/0053-maximum-subarray) |
+| [0068-text-justification](https://github.com/samaunmahmud/LeetCode-365/tree/master/0068-text-justification) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/samaunmahmud/LeetCode-365/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/samaunmahmud/LeetCode-365/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0136-single-number](https://github.com/samaunmahmud/LeetCode-365/tree/master/0136-single-number) |
@@ -183,6 +185,7 @@ This repository serves as my algorithmic laboratory and technical notebook. I am
 ## Simulation
 |  |
 | ------- |
+| [0068-text-justification](https://github.com/samaunmahmud/LeetCode-365/tree/master/0068-text-justification) |
 | [0735-asteroid-collision](https://github.com/samaunmahmud/LeetCode-365/tree/master/0735-asteroid-collision) |
 | [2352-equal-row-and-column-pairs](https://github.com/samaunmahmud/LeetCode-365/tree/master/2352-equal-row-and-column-pairs) |
 | [2390-removing-stars-from-a-string](https://github.com/samaunmahmud/LeetCode-365/tree/master/2390-removing-stars-from-a-string) |

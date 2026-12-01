@@ -50,6 +50,7 @@ This repository serves as my algorithmic laboratory and technical notebook. I am
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/samaunmahmud/LeetCode-365/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/samaunmahmud/LeetCode-365/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/samaunmahmud/LeetCode-365/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/samaunmahmud/LeetCode-365/tree/master/0038-count-and-say) |
@@ -86,6 +87,7 @@ This repository serves as my algorithmic laboratory and technical notebook. I am
 | ------- |
 | [0001-two-sum](https://github.com/samaunmahmud/LeetCode-365/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/samaunmahmud/LeetCode-365/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/samaunmahmud/LeetCode-365/tree/master/0014-longest-common-prefix) |
 | [0053-maximum-subarray](https://github.com/samaunmahmud/LeetCode-365/tree/master/0053-maximum-subarray) |
 | [0068-text-justification](https://github.com/samaunmahmud/LeetCode-365/tree/master/0068-text-justification) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/samaunmahmud/LeetCode-365/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -379,4 +381,8 @@ This repository serves as my algorithmic laboratory and technical notebook. I am
 | [0184-department-highest-salary](https://github.com/samaunmahmud/LeetCode-365/tree/master/0184-department-highest-salary) |
 | [1193-monthly-transactions-i](https://github.com/samaunmahmud/LeetCode-365/tree/master/1193-monthly-transactions-i) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/samaunmahmud/LeetCode-365/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/samaunmahmud/LeetCode-365/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->

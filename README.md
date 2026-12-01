@@ -88,6 +88,7 @@ This repository serves as my algorithmic laboratory and technical notebook. I am
 | [0001-two-sum](https://github.com/samaunmahmud/LeetCode-365/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/samaunmahmud/LeetCode-365/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/samaunmahmud/LeetCode-365/tree/master/0014-longest-common-prefix) |
+| [0033-search-in-rotated-sorted-array](https://github.com/samaunmahmud/LeetCode-365/tree/master/0033-search-in-rotated-sorted-array) |
 | [0053-maximum-subarray](https://github.com/samaunmahmud/LeetCode-365/tree/master/0053-maximum-subarray) |
 | [0068-text-justification](https://github.com/samaunmahmud/LeetCode-365/tree/master/0068-text-justification) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/samaunmahmud/LeetCode-365/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -203,6 +204,7 @@ This repository serves as my algorithmic laboratory and technical notebook. I am
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/samaunmahmud/LeetCode-365/tree/master/0033-search-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/samaunmahmud/LeetCode-365/tree/master/0162-find-peak-element) |
 | [0374-guess-number-higher-or-lower](https://github.com/samaunmahmud/LeetCode-365/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/samaunmahmud/LeetCode-365/tree/master/0704-binary-search) |

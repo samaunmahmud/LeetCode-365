@@ -50,6 +50,7 @@ This repository serves as my algorithmic laboratory and technical notebook. I am
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/samaunmahmud/LeetCode-365/tree/master/0006-zigzag-conversion) |
 | [0014-longest-common-prefix](https://github.com/samaunmahmud/LeetCode-365/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/samaunmahmud/LeetCode-365/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/samaunmahmud/LeetCode-365/tree/master/0020-valid-parentheses) |
